@@ -1,0 +1,2 @@
+# Analytics-tool-for-tracking-user-Behavior-on-a-Government-Job-Platform-PGRKAM-
+Title: Enhancing User Behavior Analytics for Pradhan Mantri Garib Kalyan Rozgar Abhiyan (PGRKRA) Job Platform This project aims to analyze user interactions on the PGRKRA job platform, uncovering patterns in job search, applications, and drop-offs. Insights will help improve engagement, identify bottlenecks, and optimize employment delivery.
